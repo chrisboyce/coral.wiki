@@ -1,0 +1,52 @@
+# Coral 
+A tool for managing polyglot monorepos.
+
+## Design Philosophy
+* Easily create reproducible environments while remaining agnostic to different languages and tooling through a system of plugins
+* Projects are self contained in their own environments but can include in local dependencies
+* Each project is buildable and runnable without polluting your local system
+* No config other than your normal config files for your particular language/tools (cargo.toml, pyproject.toml, requirements.txt, package.json, etc.)
+* Use template system for project generation
+
+## Supported Commands
+
+Commands are very similar to other build tools:
+
+* `build` - build an artifact based on target artifact type
+* `test`
+* `cover` - test coverage
+* `run` - run app
+* `clean` - clean up generated files
+* `fmt` - format code
+* `generate` - generate code if necessary
+* `help`
+* `deploy` - deploy based on deployment target (s3, ECR, etc.)
+* `changed` - shows which projects/libraries have changed between current branch and main
+* `dependencies` - shows which projects/libraries are a dependency of a specified project
+* `dependees` - shows which projects/librares depend on a specified project
+* `plugin` - subcommand for managing plugins
+* `list` - list all projects/libraries and descriptions
+* `add` - add project
+* `remove` - remove project
+* `init` - start a new coral repo
+
+## Supported Project Types
+* rust/cargo 🦀
+* rust/python/maturin 🦀🐍
+* python/conda 🐍
+* python/poetry 🐍
+* python/pip+virtualenv 🐍
+* python/pipenv 🐍
+* js/nodejs 🦏
+
+
+## Supported Build Artifacts
+* docker image
+* archive
+* executable
+
+## Supported Deployment Targets
+
+* cloud bucket (s3, gcs, azure blob)
+* local fs
+* docker registry
