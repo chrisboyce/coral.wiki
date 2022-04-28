@@ -13,6 +13,8 @@ A tool for managing polyglot monorepos.
 Commands are very similar to other build tools:
 
 * `build` - build an artifact based on target artifact type
+* `version`
+* `update` - update coral
 * `test`
 * `cover` - test coverage
 * `run` - run app
@@ -41,12 +43,12 @@ Commands are very similar to other build tools:
 
 
 ## Supported Build Artifacts
-* docker image
-* archive
+* docker image 🐋
+* archive 📦
 * executable
 
 ## Supported Deployment Targets
 
-* cloud bucket (s3, gcs, azure blob)
+* cloud bucket (s3, gcs, azure blob) 🪣
 * local fs
 * docker registry
