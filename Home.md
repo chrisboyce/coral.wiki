@@ -54,3 +54,7 @@ Commands are very similar to other build tools:
 * cloud bucket (s3, gcs, azure blob) 🪣
 * local fs
 * docker registry
+
+![coral drawio (2)](https://user-images.githubusercontent.com/21273811/165672752-154639db-831b-485c-a0a6-2f6314014db3.png)
+
+
