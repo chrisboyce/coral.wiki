@@ -7,6 +7,7 @@ A tool for managing polyglot monorepos.
 * Each project is buildable and runnable without polluting your local system
 * No config other than your normal config files for your particular language/tools (cargo.toml, pyproject.toml, requirements.txt, package.json, etc.)
 * Use template system for project generation
+* Developer portal is a first class citizen 
 
 ## Supported Commands
 
@@ -30,6 +31,7 @@ Commands are very similar to other build tools:
 * `list` - list all projects/libraries and descriptions
 * `add` - add project
 * `remove` - remove project
+* `docs` - generate docs to be used in developer portal
 * `init` - start a new coral repo
 
 ## Supported Project Types
