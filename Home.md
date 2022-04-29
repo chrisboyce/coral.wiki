@@ -10,7 +10,7 @@ A tool for managing polyglot monorepos.
 * Developer portal is a first class citizen 
 * maybe (generate sparse checkout commands to only checkout what is necessary for a specified project)
 
-## Supported Commands
+## Proposed Commands
 
 Commands are very similar to other build tools:
 
@@ -38,7 +38,7 @@ Commands are very similar to other build tools:
 * `portal` - run developer portal
 * `init` - start a new coral repo
 
-## Supported Project Types
+## Proposed Project Types
 * rust/cargo 🦀
 * rust/python/maturin 🦀🐍
 * python/conda 🐍
@@ -48,13 +48,13 @@ Commands are very similar to other build tools:
 * js/nodejs 🦏
 
 
-## Supported Build Artifacts
+## Proposed Build Artifacts
 * docker image 🐋
 * archive 📦
 * executable
 * wasm
 
-## Supported Deployment Targets
+## Proposed Deployment Targets
 
 * cloud bucket (s3, gcs, azure blob) 🪣
 * local fs
