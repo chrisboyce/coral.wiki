@@ -8,6 +8,7 @@ A tool for managing polyglot monorepos.
 * No config other than your normal config files for your particular language/tools (cargo.toml, pyproject.toml, requirements.txt, package.json, etc.)
 * Use template system for project generation
 * Developer portal is a first class citizen 
+* maybe (generate sparse checkout commands to only checkout what is necessary for a specified project)
 
 ## Supported Commands
 
@@ -21,6 +22,8 @@ Commands are very similar to other build tools:
 * `run` - run app
 * `clean` - clean up generated files
 * `fmt` - format code
+* `check` - type check code
+* `lint` - lint code
 * `generate` - generate code if necessary
 * `help`
 * `deploy` - deploy based on deployment target (s3, ECR, etc.)
@@ -32,6 +35,7 @@ Commands are very similar to other build tools:
 * `add` - add project
 * `remove` - remove project
 * `docs` - generate docs to be used in developer portal
+* `portal` - run developer portal
 * `init` - start a new coral repo
 
 ## Supported Project Types
@@ -48,12 +52,13 @@ Commands are very similar to other build tools:
 * docker image 🐋
 * archive 📦
 * executable
+* wasm
 
 ## Supported Deployment Targets
 
 * cloud bucket (s3, gcs, azure blob) 🪣
 * local fs
-* docker registry
+* docker/oci registry
 
 ![coral drawio (2)](https://user-images.githubusercontent.com/21273811/165672752-154639db-831b-485c-a0a6-2f6314014db3.png)
 
