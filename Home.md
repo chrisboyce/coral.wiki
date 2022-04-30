@@ -1,3 +1,5 @@
+Everything is TBD
+
 # Coral 
 A tool for managing polyglot monorepos.
 
