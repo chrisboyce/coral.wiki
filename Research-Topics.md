@@ -9,7 +9,7 @@ Comparison of features of various monorepo tools to help us make informed decisi
 | [pants](https://www.pantsbuild.org/) | Python, Go, Java, Scala, Shell, and Docker                                                                      |
 | [plz](https://please.build/)         | Python, Java, Go, C, C++                                                                                        |
 | [rush](https://rushjs.io/)           | JavaScript/TypeScript                                                                                           |
-| [turborepo](https://turborepo.org/)  |                                                                                                                 |
+| [turborepo](https://turborepo.org/)  | JavaScript/TypeScript                                                                                           |
 | [lerna](https://lerna.js.org/)       | JavaScript/TypeScript                                                                                           |
 | [bit](https://bit.dev/)              | JavaScript/Typescript                                                                                           |
 
