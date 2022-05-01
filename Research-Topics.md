@@ -21,20 +21,5 @@ How should we store metadata about the monorepo? The metadata should be able to 
     -   What plugins do they need?
 
 
-## Repo Initialization
-How should we initialize a monorepo? What about adding to an existing monorepo?
-
-
-| Tool      | Command                   | Arguments                                                                                                     | Notes                              |
-| --------- | ------------------------- | ------------------------------------------------------------------------------------------------------------- | ---------------------------------- |
-| nx        | `create-nx-app`           | allPrompts, appName, ci, cli, defaultBase, interactive, name, nxCloud, packageManager, preset, style, version | Similar to other create-* commands |
-| bazel     | no initialization command | N/A                                                                                                           | assumes configuration exists       |
-| pants     |                           |                                                                                                               |                                    |
-| plz       |                           |                                                                                                               |                                    |
-| rush      |                           |                                                                                                               |                                    |
-| turborepo |                           |                                                                                                               |                                    |
-| lerna     |                           |                                                                                                               |                                    |
-| bit       |                           |                                                                                                               |                                    |
-
 
 ## Add/Remove/Discovery of Projects in Repo
